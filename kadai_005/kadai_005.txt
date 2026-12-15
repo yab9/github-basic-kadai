@@ -1,0 +1,23 @@
+PS C:\Users\iwata.yuki\Desktop\TERAKOYA\課題\git_challenge> git init
+Initialized empty Git repository in C:/Users/iwata.yuki/Desktop/TERAKOYA/課題/git_challenge/.git/
+PS C:\Users\iwata.yuki\Desktop\TERAKOYA\課題\git_challenge> git add .\hello_world.txt
+PS C:\Users\iwata.yuki\Desktop\TERAKOYA\課題\git_challenge> git commit -m hello_world.txtを追加
+[main (root-commit) 949ae56] hello_world.txtを追加
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+PS C:\Users\iwata.yuki\Desktop\TERAKOYA\課題\git_challenge> git add hello_world.txt  
+PS C:\Users\iwata.yuki\Desktop\TERAKOYA\課題\git_challenge> git commit -m 日本語訳を追記       
+[main 6d38151] 日本語訳を追記
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+PS C:\Users\iwata.yuki\Desktop\TERAKOYA\課題\git_challenge> git log 
+commit 6d381512adcbfd00f6c1280a7438144306091f7c (HEAD -> main)
+Author: yab9 <yab.work9@gmail.com>
+Date:   Tue Dec 15 15:20:11 2026 +0900
+
+    日本語訳を追記
+
+commit 949ae56c219507788cb0aa0c1618c824c984fe3c
+Author: yab9 <yab.work9@gmail.com>
+Date:   Tue Dec 15 15:19:09 2026 +0900
+
+    hello_world.txtを追加
